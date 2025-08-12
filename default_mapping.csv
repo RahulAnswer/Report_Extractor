@@ -1,0 +1,55 @@
+﻿raw_test_name,canonical_test_name
+HbA1c,HbA1c
+Glycosylated Hemoglobin (HbA1c),HbA1c
+HIGHLY SENSITIVE C-REACTIVE PROTEIN (hs-CRP),hs-CRP
+HS-CRP,hs-CRP
+C-REACTIVE PROTEIN (CRP),CRP
+Lipoprotein (a) [Lp(a)],Lp(a)
+Lipoprotein (a),Lp(a)
+LP(A),Lp(a)
+HDL CHOLESTEROL - DIRECT,HDL Cholesterol Direct
+HDL Cholesterol,HDL Cholesterol Direct
+LDL CHOLESTEROL - DIRECT,LDL Cholesterol -Direct
+LDL Cholesterol,LDL Cholesterol -Direct
+VLDL CHOLESTEROL,VLDL
+V.L.D.L Cholesterol,VLDL
+Serum VLDL Cholesterol,VLDL
+NON-HDL CHOLESTEROL,Non-HDL Cholesterol
+Non-HDL Cholesterol,Non-HDL Cholesterol
+Non HDL Cholesterol,Non-HDL Cholesterol
+TRIGLYCERIDES,Triglycerides
+Total Cholesterol,Total Cholesterol
+Cholesterol HDL,HDL-C
+Cholesterol LDL,LDL-C
+Vitamin D 25 - Hydroxy,Vitamin D Total-25 Hydroxy
+25-OH VITAMIN D (TOTAL),Vitamin D Total-25 Hydroxy
+Vitamin D 25,Vitamin D Total-25 Hydroxy
+Vitamin B-12,Vitamin B12
+Vitamin - B12,Vitamin B12
+VITAMIN B-12,Vitamin B12
+Mentzer Index,Mentzer Index
+RED CELL DISTRIBUTION WIDTH INDEX (RDWI),RDWI
+Neutrophils Percentage,Neutrophils (%)
+Lymphocytes Percentage,Lymphocytes (%)
+Monocytes Percentage,Monocytes (%)
+Eosinophils Percentage,Eosinophils (%)
+Basophils Percentage,Basophils (%)
+Neutrophils - Absolute Count,Absolute Neutrophil Count
+Lymphocytes - Absolute Count,Absolute Lymphocyte Count
+Monocytes - Absolute Count,Absolute Monocyte Count
+Eosinophils - Absolute Count,Absolute Eosinophil Count
+Basophils - Absolute Count,Absolute Basophils Count
+Glucose Fasting,Glucose Fasting
+Estimated Average Glucose,Estimated Average Glucose
+SGOT/SGPT Ratio,SGOT/SGPT Ratio
+Albumin :Globulin Ratio,Albumin/Globulin Ratio
+Bun/Creatinine Ratio,BUN/Creatinine Ratio
+Urea / Creatinine Ratio,Urea/Creatinine Ratio
+Creatinine,"Creatinine, Serum"
+Creatinine - Serum,"Creatinine, Serum"
+Creatinine - Serum Photometry,"Creatinine, Serum"
+CREATININE - SERUM PHOTOMETRY,"Creatinine, Serum"
+BUN,BUN
+BLOOD UREA NITROGEN (BUN),BUN
+eGFR (CKD-EPI),eGFR
+EST. GLOMERULAR FILTRATION RATE (eGFR),eGFR
